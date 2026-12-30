@@ -36,7 +36,7 @@ Reference image, to be passed to the generator: <concept.jpgの絶対パス>
 - **切り抜き**: マゼンタ（`#FF00FF`）一色の地に、影なしで間を空けて並べさせると、地がほぼ均一になり、色の差だけで切り分けられた。
 - **まとめ描き**: 3体を1枚に描かせて切り分けられた。6〜8体はまだ試していない。
 - **時間と混雑**: 1枚約1分。4つ同時に呼ぶと503（`No capacity available`）が増えた。少し待てば通る。
-- **上限**（契約によって変わる）: 約40分で13枚を作ると `429 RESOURCE_EXHAUSTED` になり、回復まで約4時間半と出た。`agy usage` の残量には現れない。応答に `RESOURCE_EXHAUSTED` があれば、書かれた回復時刻まで呼ばない。
+- **上限**（契約によって変わる）: 約40分で13枚を作ると `429 RESOURCE_EXHAUSTED` になり、回復まで約4時間半と出た。`agy usage` の残量には現れない。応答の書き方は毎回違うため、`429`、`RESOURCE_EXHAUSTED`、`ResourceExhausted`、`exhausted your capacity` のどれかがあれば上限と見なし、書かれた回復時刻まで呼ばない。混雑の503とは区別する。
 
 ## 調べたこと
 
