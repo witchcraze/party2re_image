@@ -11,7 +11,7 @@ Antigravity CLI（`agy`）を文字だけの指示で呼び、Nano Bananaに描�
 ## 手順
 
 1. パックの `README.md` にある画風の文と `concept.jpg` を用意する。
-2. 1枚に1つのIDを描かせる。人物や敵は縦横比 `1:1` とし、題材の説明に続けて `An isolated subject on a transparent background, with no shadow, ground or glow.` と書く。場所の背景は `16:9` にする。
+2. 1枚に1つのIDを描かせる。人物や敵は縦横比 `1:1` とし、指示文の最初に `Use Nano Banana 3 to create a PNG with a transparent background.`、題材の説明のあとに `An isolated subject on a transparent background, with no shadow, ground or glow.` と書く。モデル名とPNGの両方を明示する。場所の背景は `16:9` にする。
 3. 次の形で呼ぶ。
 
 ```sh
@@ -38,7 +38,7 @@ Reference image, to be passed to the generator: <concept.jpgの絶対パス>
 
 ## 調べたこと
 
-- 透過は設定する項目がないため、指示文で頼む（参考: [利用者の投稿](https://www.reddit.com/r/google_antigravity/comments/1ygs7nd/nanobanana3_in_antigravity/)）。モデル自体は[透過出力に対応している](https://docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-best-practices)。この手引きではまだ試していない。
+- 透過は設定する項目がないため、指示文で頼む。「Nano Banana 3を使って、背景が透明なPNGを作成して」と明示すると透過画像ができた、という報告がある（参考: [利用者の投稿](https://www.reddit.com/r/google_antigravity/comments/1ygs7nd/nanobanana3_in_antigravity/)）。モデル自体は[透過出力に対応している](https://docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-best-practices)。この手引きではまだ試していない。
 - 上限の公式な数値は見つからなかった。[ほかの利用者](https://github.com/google-antigravity/antigravity-cli/issues/2455)は、1回の枠を7〜9枚前後と推定している。
 - 直前に作った絵を次々に参照すると、画風が少しずつずれるという報告がある。基準の絵を毎回渡し、画風の文を変えない。
 
