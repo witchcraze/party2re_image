@@ -33,4 +33,4 @@ party2reの[画像の一覧と形式](https://github.com/witchcraze/party2re/tre
 
 ## 7. 置いて記録する
 
-画像を `images/` に置き、同じPull Requestで `records/` に作り方を書く。人物や敵は、背景が本当に透けているかを、暗い色と明るい色の上に置いて確かめる。
+画像を、表示する大きさの2〜3倍まで縮小して `images/` に置き、同じPull Requestで `records/` に作り方を書く。人物や敵は、背景が本当に透けているかを、暗い色と明るい色の上に置いて確かめる。

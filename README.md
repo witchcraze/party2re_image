@@ -12,6 +12,8 @@ methods/           作り方の手引き。コンセプトから量産までの�
 LICENSES/          画像に付ける独自ライセンスの全文
 ```
 
+ゲームで表示する大きさの2〜3倍を目安に縮小して置く。大きすぎる画像は、遊ぶ人の読み込みを遅くする。
+
 置くのは、採用した画像、コンセプトイメージ、文章だけ。採用しなかった候補や、制作に使ったスクリプトは置かない。
 
 ## 参加する
@@ -20,7 +22,7 @@ LICENSES/          画像に付ける独自ライセンスの全文
 
 1. [必要な画像の一覧と形式](https://github.com/witchcraze/party2re/tree/main/docs/assets)から、作るアセットIDを選ぶ。
 2. パックの `README.md` と `concept.jpg` を見て、画風を合わせる。作り方に迷ったら、[全体の流れ](methods/workflow.md)と[道具ごとの方法](methods/README.md)を見る。
-3. 画像を `images/`、作り方を `records/` に置いて、Pull Requestを送る。画像は1つのアセットIDにつき1枚。人物や敵は、正方形で背景が透けたPNG、場所の背景は横長（16:9など）にする。
+3. 画像を `images/`、作り方を `records/` に置いて、Pull Requestを送る。画像は1つのアセットIDにつき1枚。人物は160px、敵は320pxの正方形で、背景が透けたPNGにする。場所の背景は横長（16:9など）のJPEGにする。
 
 lanternの画像は、[#7](https://github.com/witchcraze/party2re_image/issues/7) の手順で少しずつ増やしている。
 
