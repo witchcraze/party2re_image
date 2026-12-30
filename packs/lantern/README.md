@@ -1,6 +1,6 @@
 # lantern（夕暮れのランタン）
 
-party2reの標準パックの候補。名前とIDは仮で、公開するまで変えられる。画風の基準は [concept.jpg](concept.jpg)、作った過程は [record.md](record.md) にある。
+party2reの標準パックの候補。名前とIDは仮で、公開するまで変えられる。画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
 
 ## 特徴
 
@@ -28,4 +28,4 @@ Every design is original and resembles no existing game, film, brand or characte
 
 ## ライセンス
 
-[LicenseRef-Nano-Banana-Output](../../LICENSES/LicenseRef-Nano-Banana-Output.txt)。違う条件の画像を加えるときは、`record.md` の制作単位を分けて書く。
+[LicenseRef-Nano-Banana-Output](../../LICENSES/LicenseRef-Nano-Banana-Output.txt)。違う条件の画像を加えるときは、記録を分けて書く。
