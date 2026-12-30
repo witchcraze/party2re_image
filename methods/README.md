@@ -6,7 +6,8 @@
 
 | 方法 | 向いている場面 |
 | --- | --- |
-| [agy-nano-banana](agy-nano-banana.md) | AIエージェントから、画風を揃えて少しずつ作る |
+| [antigravity-web](antigravity-web.md) | Web版のAntigravityに任せて、多くの画像を作る |
+| [agy-nano-banana](agy-nano-banana.md) | 手元のAIエージェントから、少しずつ作る |
 
 ## どの環境でも動くように書く
 

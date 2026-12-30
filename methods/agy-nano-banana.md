@@ -38,7 +38,7 @@ Reference image, to be passed to the generator: <concept.jpgの絶対パス>
 
 ## 調べたこと
 
-- 透過は設定する項目がないため、指示文で頼む。「Nano Banana 3を使って、背景が透明なPNGを作成して」と明示すると透過画像ができた、という報告がある（参考: [利用者の投稿](https://www.reddit.com/r/google_antigravity/comments/1ygs7nd/nanobanana3_in_antigravity/)）。モデル自体は[透過出力に対応している](https://docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-best-practices)。この手引きではまだ試していない。
+- 透過は設定する項目がないため、指示文で頼む。「Nano Banana 3を使って、背景が透明なPNGを作成して」と明示すると透過画像ができた、という報告がある（参考: [利用者の投稿](https://www.reddit.com/r/google_antigravity/comments/1ygs7nd/nanobanana3_in_antigravity/)）。モデル自体は[透過出力に対応している](https://docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-best-practices)。同じモデルを使う[Web版](antigravity-web.md)では透過PNGになった。`agy` ではまだ試していない。
 - 上限の公式な数値は見つからなかった。[ほかの利用者](https://github.com/google-antigravity/antigravity-cli/issues/2455)は、1回の枠を7〜9枚前後と推定している。
 - 直前に作った絵を次々に参照すると、画風が少しずつずれるという報告がある。基準の絵を毎回渡し、画風の文を変えない。
 
