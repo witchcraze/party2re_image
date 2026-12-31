@@ -16,7 +16,6 @@ party2reの標準パックの候補。名前とIDは仮で、公開するまで�
 - **色**: 全体は土の色。題材ごとに目立つ色を1つ持たせ、輪郭と色で見分けられるようにする。
 - **向き**: 人物は右、モンスターは左。
 - **背景**: 夕暮れの暗さで、人物より明暗差を小さくする。地面は下から40%で、模様を控える。
-- **マークと状態**: 16pxで見せるため、生成せずSVGで描く。
 
 生成サービスで作るときは、`concept.jpg` を参照画像に渡し、題材の説明のあとに次の文をそのまま付ける。
 
@@ -26,6 +25,12 @@ Proportions: people are two and a half heads tall with large heads, simple faces
 Every design is original and resembles no existing game, film, brand or character. The picture holds no text, letters, numbers, logo, watermark, frame or interface.
 ```
 
-## ライセンス
+## 出どころ
 
-[LicenseRef-Nano-Banana-Output](../../LICENSES/LicenseRef-Nano-Banana-Output.txt)。違う条件の画像を加えるときは、記録を分けて書く。
+| 揃えるもの | このパック |
+| --- | --- |
+| 作成経路 | GoogleのNano Banana（Antigravity）によるAI生成 |
+| ライセンス | [LicenseRef-Nano-Banana-Output](../../LICENSES/LicenseRef-Nano-Banana-Output.txt) |
+| 作者 | witchcraze |
+
+どれかが違う画像は、このパックに入れない（[揃えるもの](../../methods/workflow.md#1つのパックで揃えるもの)）。16pxのマークはSVGで描くので、別のパックにする。
