@@ -57,3 +57,14 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_name_change`: a fortune teller's little shop for changing names, a crystal sphere on a side table, purple fabric curtains, blank parchment rolls and a window; floor: warm muted plum-brown wood; indoors.
 - `bg_none`: an entirely empty simple room, a plain warm cream plaster wall and a quiet flat wood plank floor, no furnishings, no windows or markings; floor: muted tan wood; outdoors.
 - `bg_phantom`: an ethereal phantom realm terrace, airy pale lavender arches and floating pale translucent shapes on distant platforms with warm sunlight, no beings; floor: muted lilac-gray stone; outdoors.
+
+- `bg_photo`: a charming fantasy photography studio, plain rolled pale blue backdrop cloth, a wooden bellows camera on a tripod and a tall simple reflector lamp at the far edge, no people; floor: warm muted cinnamon planks; indoors.
+- `bg_plantation`: a sunny orderly vegetable garden with crops in distant beds and a small glass greenhouse, broad empty dirt foreground; floor: warm mid-tone earth; outdoors.
+- `bg_reborn`: a peaceful reincarnation chamber with a tall softly luminous golden column and a circular altar at the rear, clean cream walls without text; floor: warm beige stone; indoors.
+- `bg_sanctuary`: a white-cloud sanctuary above the world, broad open quiet marble terrace, rounded clouds and a few delicate pale pillars, golden midday sunlight; floor: muted peach-gray stone; outdoors.
+- `bg_sealed`: a magical sealed boundary in a sunlit stone clearing, a single pale gold ring of light suspended above a simple circular plinth in the middle distance, distant green hills; floor: muted sage stone; outdoors.
+- `bg_snow`: a serene snowfield at a warm golden late-afternoon hour, soft snow-covered hills and a few rounded fir trees in the distance, broad level pale-blue snow foreground darker than the distant lit snow; floor: muted cool blue-gray snow; outdoors.
+- `bg_sp_change`: a goddess's spring, a small tranquil stone fountain with clear aquamarine water and a shell-shaped stone ornament framed by flowering trees and pale stone arches, no statue of a person; floor: muted green-gray stone; outdoors.
+- `bg_takarakuzi`: a tiny village lottery-ticket booth, a wooden counter displaying colorful blank paper slips in neat trays and a locked wooden prize chest, a blue striped canopy, no text or numbers; floor: warm taupe cobblestone; outdoors.
+
+全40枚を既存背景11枚と並べ、40pxサムネイル・実際の人物40px重ねで確認。背景は人物の輪郭より薄い線、広い前景。暗黒空間のみ題材に合わせて暗紫、その他の明るい昼との一貫性を維持。スキップなし。
