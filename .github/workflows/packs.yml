@@ -1,4 +1,5 @@
 # Checks what AGENTS.md asks of every pack: a record and one licence for each picture, and one pack per pull request.
+# Then puts each pack together and has party2re check it as its server would.
 name: packs
 on:
   pull_request:
@@ -44,3 +45,35 @@ jobs:
             [ "$(grep -c . <<< "$changed")" -le 1 ] || fail "one pull request changes the pictures of several packs: $(paste -sd' ' <<< "$changed")"
           fi
           exit $failed
+      - name: Put the packs together
+        run: |
+          shopt -s nullglob
+          for pack in packs/*/; do
+            name=$(basename "$pack"); out="dist/$name"
+            mkdir -p "$out/images"
+            cp "$pack"images/* "$out/images/"
+            licence=$(jq -r '.units.all.license' "$pack/pack.json")
+            grep -qwF -- "$licence" "$pack/README.md" || { echo "::error::$name: pack.json and README.md name different licences"; exit 1; }
+            (cd "$out" && ls images) | jq -Rn '[inputs | {key: sub("\\.[^.]*$"; ""), value: {file: ("images/" + .), unit: "all"}}] | from_entries' > images.json
+            jq --slurpfile images images.json --rawfile text "LICENSES/$licence.txt" \
+              --arg id "$name" --arg date "$(git log -1 --format=%cs -- "$pack"images)" \
+              --arg record "https://github.com/$GITHUB_REPOSITORY/tree/$(git rev-parse HEAD)/packs/$name/records" \
+              '.id = $id | .images = $images[0] | .units.all += {license_text: $text, date: $date, record: $record}' \
+              "$pack/pack.json" > "$out/pack.json"
+          done
+      - uses: actions/checkout@v7
+        with:
+          repository: witchcraze/party2re
+          path: party2re
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: party2re/go.mod
+          cache-dependency-path: party2re/go.sum
+      - name: Check them as party2re's server would
+        working-directory: party2re
+        run: |
+          go build -o ../checker ./scripts/assets
+          for pack in ../dist/*/; do
+            # The checker only warns of an ID it does not know. Here that is a misspelled file name.
+            found=$(../checker check "$pack" 2>&1) && [ -z "$found" ] || { echo "::error::$(basename "$pack"): $found"; exit 1; }
+          done
