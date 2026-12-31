@@ -52,3 +52,20 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_map14`: a sunken strait with the ruins of arched stone docks beneath shallow clear aqua water, distant submerged columns and simple schools of light beams only, no fish or creatures; broad dry-looking sandy level foreground; floor: muted teal-beige sand; outdoors.
 - `bg_map15`: a fortress of clockwork soldiers, an empty bronze and gray mechanical gate with cogs, pipes and rivets along the back wall, warm sunlit courtyard; floor: muted warm gray flagstones; outdoors.
   - bg_map7: 初回は屋外になったので1回再生成し、洞窟天井を明確化。
+
+- `bg_map16`: a bright underground crystal mine, with three broad crystal clusters of pale clear white and turquoise, rounded warm ochre rock walls, a short wooden mine rail along the rear only, soft shafts of warm light at the top and a wide quiet flat foreground; floor: muted tan-gray rock; outdoors.
+- `bg_map16_amethyst`: the exact same crystal mine in the second reference, retaining all walls, mine rail, lantern and floor; change only the crystal clusters to purple amethyst and pale violet highlights; floor: muted tan-gray rock; outdoors.
+- `bg_map16_emerald`: the exact same crystal mine in the second reference, retaining all walls, mine rail, lantern and floor; change only the crystal clusters to bright emerald green and pale mint highlights; floor: muted tan-gray rock; outdoors.
+- `bg_map16_gibeon`: the exact same crystal mine in the second reference, retaining all walls, mine rail, lantern and floor; change only the crystal clusters to metallic iron-gray meteorite with pale silver faces; floor: muted tan-gray rock; outdoors.
+- `bg_map16_ruby`: the exact same crystal mine in the second reference, retaining all walls, mine rail, lantern and floor; change only the crystal clusters to warm crimson ruby and pale pink highlights; floor: muted tan-gray rock; outdoors.
+- `bg_map16_sapphire`: the exact same crystal mine in the second reference, retaining all walls, mine rail, lantern and floor; change only the crystal clusters to royal blue sapphire with pale sky-blue highlights; floor: muted tan-gray rock; outdoors.
+- `bg_map16_topaz`: the exact same crystal mine in the second reference, retaining all walls, mine rail, lantern and floor; change only the crystal clusters to golden orange topaz with pale yellow highlights; floor: muted tan-gray rock; outdoors.
+- `bg_map17`: a royal tomb hall, a single carved stone sarcophagus on a raised step, relief crown emblem, pillars with faded gold ornaments, warm light shafts from ceiling; floor: muted tawny sandstone; outdoors.
+- `bg_map17_under`: a completely enclosed deeper underground royal tomb, solid low vaulted violet-gray stone ceiling fills the top, no windows, no sky, no vegetation; a sealed ornate stone sarcophagus and ancient urns beside a dark stairway, warm amber light on the broad stone floor; floor: muted brown-violet stone; outdoors.
+- `bg_stage3`: a sea cave open to a sunny turquoise ocean, rounded sandstone cavern ceiling across the upper frame, small tide pools in the distance, broad empty dry sand foreground; floor: warm muted gold sand; outdoors.
+- `bg_stage4`: a strange hellish beach with deep red-orange rocks, bright warm amber sky and calm red-toned sea far behind a wide strip of volcanic sand; floor: muted rust-brown sand; outdoors.
+- `bg_stage5`: the circular study inside a magician's tower, arcane shelves, a glowing pastel crystal globe on a pedestal, tall arched windows and sunny light, no lettering; floor: muted plum-brown stone; indoors.
+  - bg_map16_*: 2枚目に今回の bg_map16.jpg を参照。追加指示: The first reference sets the style. The second reference is the identical mine design. Change only the specified crystal colours; keep composition and floor identical.
+  - bg_map17_under: 初回屋外化のため1回再生成し、閉じた地下室にした。
+
+全40枚を40pxサムネイルで既存背景と比較し、既存人物・敵40pxの重ねで視認性を確認。スキップなし。
