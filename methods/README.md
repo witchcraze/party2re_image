@@ -7,7 +7,7 @@
 | 方法 | 向いている場面 |
 | --- | --- |
 | [antigravity-web](antigravity-web.md) | Web版のAntigravityに任せて、多くの画像を作る |
-| [codex-gpt-image](codex-gpt-image.md) | 手元のCodexに任せて、透過画像を作る |
+| [codex-gpt-image](codex-gpt-image.md) | Codexに任せて、透過画像を作る。web版の定期実行を主に使う予定 |
 | [agy-nano-banana](agy-nano-banana.md) | 手元のAIエージェントから、少しずつ作る |
 
 ## どの環境でも動くように書く
