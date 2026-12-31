@@ -30,7 +30,7 @@ Every design is original and resembles no existing game, film, brand or characte
 
 | 揃えるもの | このパック |
 | --- | --- |
-| 作成経路 | OpenAIのgpt-image（Codex）によるAI生成 |
+| 作成経路 | OpenAIのgpt-image（ChatGPTのdot、Codex）によるAI生成 |
 | ライセンス | [LicenseRef-OpenAI-Image-Output](../../LICENSES/LicenseRef-OpenAI-Image-Output.txt) |
 | 作者 | witchcraze |
 
