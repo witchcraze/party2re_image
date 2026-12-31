@@ -44,3 +44,16 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_fortress`: a formidable but sunny stone fortress courtyard, thick battlements, closed heavy wooden gates and plain muted red banners; floor: warm gray-brown flagstones; outdoors.
 - `bg_free`: a casual open-air flea market, with scattered mismatched low tables of used pots and folded blankets, no people, village garden walls in the distance; floor: warm muted dusty ochre paving; outdoors.
   - bg_event2/3: 2枚目に今回の bg_event1.jpg を参照。追加指示: The first reference sets the style. The second shows the same market square. Keep the same location and change only the specified number and variety of stalls and festivities.
+
+- `bg_gem_store`: a gemstone shop with a glass case displaying large uncut ruby, sapphire and emerald, and a jeweler's magnifying lens on a small wooden counter; pastel cream walls; floor: muted chestnut wooden floor; indoors.
+- `bg_god`: a radiant temple among soft white clouds, cream columns, golden sun disk and pale blue open sky; wide flat platform; floor: warm pale ochre stone; outdoors.
+- `bg_goods`: a cozy furniture and general goods store with an upholstered chair, small wooden cabinet and shelf of pots; muted pastel walls; floor: warm tawny wood; indoors.
+- `bg_grave`: a quiet garden cemetery with several smooth unlettered gravestones, a stone gate and leafy trees in the background; no people; floor: muted moss-green grass; outdoors.
+- `bg_helper`: a friendly help-request reception desk in a village hall with shelves, a brass service bell and neatly rolled blank papers; floor: muted terracotta floor tiles; indoors.
+- `bg_join_guild`: an adventurers' guild reception room with a welcoming counter and several plain colored pennants, a large wooden door and a neatly stacked chest; floor: warm medium-brown floorboards; indoors.
+- `bg_library`: an old library reading hall with two tall bookshelves, a book resting open on a lectern and high arched windows, pale ochre walls; floor: muted walnut floorboards; indoors.
+- `bg_lot`: a village raffle booth, with a wooden revolving lottery drum for colored balls, a small tray of colored wooden balls and a striped awning, no numerals; floor: warm tan cobblestones; outdoors.
+- `bg_medal`: a small royal exchange chamber, a modest golden throne at the back, shelves of simple gold medallions and a plain red curtain; floor: muted burnt-orange tiles; indoors.
+- `bg_name_change`: a fortune teller's little shop for changing names, a crystal sphere on a side table, purple fabric curtains, blank parchment rolls and a window; floor: warm muted plum-brown wood; indoors.
+- `bg_none`: an entirely empty simple room, a plain warm cream plaster wall and a quiet flat wood plank floor, no furnishings, no windows or markings; floor: muted tan wood; outdoors.
+- `bg_phantom`: an ethereal phantom realm terrace, airy pale lavender arches and floating pale translucent shapes on distant platforms with warm sunlight, no beings; floor: muted lilac-gray stone; outdoors.
