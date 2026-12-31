@@ -15,8 +15,6 @@ jobs:
         with:
           fetch-depth: 0
       - name: Check the packs
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           shopt -s nullglob
           failed=0
@@ -40,8 +38,9 @@ jobs:
             done
             unset seen
           done
-          if [ -n "$BASE" ]; then
-            changed=$(git diff --name-only "$BASE...HEAD" -- 'packs/*/images/*' | cut -d/ -f2 | sort -u)
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            # HEAD merges the pull request into main as it is now. The event's base.sha can be older, and would count what others merged since.
+            changed=$(git diff --name-only HEAD^1 HEAD -- 'packs/*/images/*' | cut -d/ -f2 | sort -u)
             [ "$(grep -c . <<< "$changed")" -le 1 ] || fail "one pull request changes the pictures of several packs: $(paste -sd' ' <<< "$changed")"
           fi
           exit $failed
