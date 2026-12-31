@@ -25,3 +25,11 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_antlion`: a sunny sandy desert with a shallow wide bowl-shaped sand pit, a few pale sandstone cliffs and sparse scrub in the distance; floor: ochre sand; outdoors.
 - `bg_auction`: a village auction hall with an empty wooden auctioneer's stand, a small low display pedestal and rows of wooden benches against the walls; floor: muted terracotta tile; indoors.
 - `bg_bar`: a cozy daytime village tavern with a wooden counter, a few casks and pewter mugs on the far wall; floor: warm honey-brown planks; indoors.
+
+- `bg_black_market`: a discreet back-alley shop beneath a striped canopy, wooden shelves of unmarked sacks and unusual trinkets, bright daylight from the open front; floor: muted reddish-brown cobbles; indoors.
+- `bg_burn`: a fiery wilderness of orange volcanic ridges with a few distant ribbons of lava under a clear warm sky; safe broad bare rocky foreground; floor: warm russet stone; outdoors.
+- `bg_casino`: an ornate medieval fantasy gaming hall with a large unmarked dice table, tokens and festive lanterns, pale walls with gold trim; floor: muted warm crimson carpet; indoors.
+- `bg_chapel`: a tiny chapel with tall arched windows, an arched altar and simple floral carvings in cream stone; floor: warm tan flagstones; indoors.
+- `bg_cosmic`: a whimsical sunlit cosmic landscape with an airy clear blue sky, large distant pastel planets and stars, a quiet flat floating stone platform; floor: muted dusty lilac stone; outdoors.
+- `bg_darkness`: an otherworldly empty dark-space void, not a building or temple: a vast smooth deep purple and indigo backdrop with a few soft floating black silhouettes of rocks, a broad quiet floating floor under warm ambient light; no blue sky, no architectural arches; floor: muted lavender-gray stone; outdoors.
+  - bg_darkness: 初稿は建築物に寄ったため1回再生成。遠景を暗紫の空間、前景は暖光の当たる石床とした。
