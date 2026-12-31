@@ -1,0 +1,46 @@
+# Checks what AGENTS.md asks of every pack: a record and one licence for each picture, and one pack per pull request.
+name: packs
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Check the packs
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          shopt -s nullglob
+          failed=0
+          fail() { echo "::error::$1"; failed=1; }
+          for pack in packs/*/; do
+            name=$(basename "$pack")
+            mapfile -t licences < <(grep -ohE 'LicenseRef-[A-Za-z0-9.-]+[A-Za-z0-9]' "$pack/README.md" | sed 's/\.txt$//' | sort -u)
+            [ ${#licences[@]} -eq 1 ] || fail "$name: README.md must name exactly one licence, found: ${licences[*]:-none}"
+            [ -f "LICENSES/${licences[0]}.txt" ] || fail "$name: LICENSES/${licences[0]}.txt is missing"
+            records=("$pack"records/*.md)
+            for record in "${records[@]}"; do
+              found=$(grep -ohE 'LicenseRef-[A-Za-z0-9.-]+[A-Za-z0-9]' "$record" | sed 's/\.txt$//' | sort -u | paste -sd' ')
+              [ "$found" = "${licences[0]}" ] || fail "$record: licence is '${found:-none}', the pack's is '${licences[0]}'"
+            done
+            declare -A seen=()
+            for image in "$pack"images/*; do
+              file=$(basename "$image"); id=${file%.*}
+              [ -z "${seen[$id]:-}" ] || fail "$name: $id has two pictures"
+              seen[$id]=1
+              grep -qwF -- "$id" "${records[@]}" /dev/null || fail "$image: no record names $id"
+            done
+            unset seen
+          done
+          if [ -n "$BASE" ]; then
+            changed=$(git diff --name-only "$BASE...HEAD" -- 'packs/*/images/*' | cut -d/ -f2 | sort -u)
+            [ "$(grep -c . <<< "$changed")" -le 1 ] || fail "one pull request changes the pictures of several packs: $(paste -sd' ' <<< "$changed")"
+          fi
+          exit $failed
