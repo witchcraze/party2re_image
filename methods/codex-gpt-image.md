@@ -11,11 +11,12 @@ Codexに頼み、付属の `image_gen` で描かせる。APIキーは要らず�
 
 ## web版に任せる
 
-まだ試していない。公式の説明で分かったことだけを書く。
+GitHubとの連携と、クラウドの環境で動くことは、利用者が確かめた。画像の生成からPull Requestまで通すことは、まだ試していない。
 
-- [クラウドの環境](https://learn.chatgpt.com/docs/environments/cloud-environments)にこのリポジトリを選んで公開すると、`git` と `gh` を使える。「Limit Git access to selected repositories」で、ほかのリポジトリに触れないようにできる。
-- [定期実行](https://learn.chatgpt.com/docs/automations)は、webの「Scheduled」で作る。毎回新しいチャットで始まる形にする。定期実行からクラウドの環境を使えるかは、説明に書かれていない。
-- 登録する前に、同じ文を手で1回実行し、透過画像のPull Requestまで出ることを確かめる。
+- **リポジトリを設定で選べない。** Antigravityはリポジトリをプロジェクトとして指定できるが、web版の定期実行には、その欄がない。指示文でリポジトリのURLを渡し、`git clone` から始めさせる。文は、パックのIssueの「頼み方」にある。
+- 前の回の複製が残っているとは限らない。続きに要るものは、すべてIssue、Pull Request、`main` に置く。
+- [定期実行](https://learn.chatgpt.com/docs/automations)は、webの「Scheduled」で作る。毎回新しいチャットで始まる形にする。
+- 登録する前に、同じ文に「新しい画像は3枚まで」と足して手で1回実行し、透過画像のPull Requestまで出ることを確かめる。
 
 ## 手元のCodex CLIに任せる
 
