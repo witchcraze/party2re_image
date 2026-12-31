@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "id": "sunflower",
+  "name": "昼のひまわり",
+  "version": "0.1.0",
+  "units": {
+    "all": {
+      "methods": [
+        "ai"
+      ],
+      "tools": [
+        "ChatGPT",
+        "Codex"
+      ],
+      "models": [
+        "gpt-image"
+      ],
+      "creator": "witchcraze",
+      "license": "LicenseRef-OpenAI-Image-Output",
+      "credits": [],
+      "sources": []
+    }
+  }
+}

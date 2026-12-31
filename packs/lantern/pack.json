@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "lantern",
+  "name": "夕暮れのランタン",
+  "version": "0.1.0",
+  "units": {
+    "all": {
+      "methods": [
+        "ai"
+      ],
+      "tools": [
+        "Antigravity"
+      ],
+      "models": [
+        "Nano Banana 3"
+      ],
+      "creator": "witchcraze",
+      "license": "LicenseRef-Nano-Banana-Output",
+      "credits": [],
+      "sources": []
+    }
+  }
+}
