@@ -33,3 +33,14 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_cosmic`: a whimsical sunlit cosmic landscape with an airy clear blue sky, large distant pastel planets and stars, a quiet flat floating stone platform; floor: muted dusty lilac stone; outdoors.
 - `bg_darkness`: an otherworldly empty dark-space void, not a building or temple: a vast smooth deep purple and indigo backdrop with a few soft floating black silhouettes of rocks, a broad quiet floating floor under warm ambient light; no blue sky, no architectural arches; floor: muted lavender-gray stone; outdoors.
   - bg_darkness: 初稿は建築物に寄ったため1回再生成。遠景を暗紫の空間、前景は暖光の当たる石床とした。
+
+- `bg_den`: an eerie haunted cave of smooth old stone and a few pale spectral lanterns, warm daylight through a large opening, no ghosts or creatures; floor: muted slate-brown stone; indoors.
+- `bg_event`: a cheerful festival square with a floral arch, colorful bunting and a striped canopy near a round fountain; floor: warm tan cobblestones; outdoors.
+- `bg_event1`: a small traveling merchant market in a broad leafy village square, one open striped market stall with crates and baskets, stone houses in the distance; floor: warm tan cobblestones; outdoors.
+- `bg_event2`: the same traveling merchant market square shown in the second reference, keeping the architecture and well, adding a third purple-striped stall with folded cloth, a fourth stall with pottery and a single string of pennants; no people; floor: warm tan cobblestones; outdoors.
+- `bg_event3`: the same traveling merchant market square shown in the second reference at its busiest: five varied colorful striped stalls with baskets and fabrics and festive pennants, all along the back edge leaving a broad quiet front; no people; floor: warm tan cobblestones; outdoors.
+- `bg_exile`: a ceremonial judicial hall for the decision of exile, an empty raised carved wooden seat, balanced scales and two plain banners against pale sandstone walls; floor: warm reddish-brown stone; indoors.
+- `bg_farm`: a pastoral monster boarding ranch with an empty fenced green paddock and low red-roof barn, a trough and a few rounded hills; floor: muted olive-green grass; outdoors.
+- `bg_fortress`: a formidable but sunny stone fortress courtyard, thick battlements, closed heavy wooden gates and plain muted red banners; floor: warm gray-brown flagstones; outdoors.
+- `bg_free`: a casual open-air flea market, with scattered mismatched low tables of used pots and folded blankets, no people, village garden walls in the distance; floor: warm muted dusty ochre paving; outdoors.
+  - bg_event2/3: 2枚目に今回の bg_event1.jpg を参照。追加指示: The first reference sets the style. The second shows the same market square. Keep the same location and change only the specified number and variety of stalls and festivities.
