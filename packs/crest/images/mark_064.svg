@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g stroke="#2A1B17" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(0.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(45.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(90.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(135.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(180.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(225.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(270.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <g transform="rotate(315.0 8 8)">
+    <rect x="6.7" y="0.9" width="2.6" height="3.4" fill="#A9B4C4"/>
+    </g>
+    <circle cx="8" cy="8" r="4.9" fill="#A9B4C4"/>
+    <circle cx="8" cy="8" r="4.6" fill="#A9B4C4" stroke="none"/>
+    <circle cx="8" cy="8" r="2" fill="#2A1B17" stroke="none"/>
+  </g>
+</svg>

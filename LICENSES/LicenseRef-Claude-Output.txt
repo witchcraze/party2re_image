@@ -1,0 +1,12 @@
+The images of this production unit are SVG drawings that Anthropic's Claude
+wrote as code. They were not drawn by a human.
+
+Use them under the terms that Anthropic sets for outputs of its services, as
+they apply to you. As of 2026-12-31 these include:
+
+- Anthropic Consumer Terms of Service: https://www.anthropic.com/legal/consumer-terms
+- Anthropic Commercial Terms of Service: https://www.anthropic.com/legal/commercial-terms
+- Anthropic Usage Policy: https://www.anthropic.com/legal/aup
+
+This project grants no rights beyond those terms and makes no statement on
+uses that they do not address. Read them before you use the images.

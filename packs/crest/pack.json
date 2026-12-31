@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "crest",
+  "name": "紋章としるし",
+  "version": "0.1.0",
+  "units": {
+    "all": {
+      "methods": [
+        "ai"
+      ],
+      "tools": [
+        "Claude Code"
+      ],
+      "models": [
+        "claude-opus-5-6"
+      ],
+      "creator": "witchcraze",
+      "license": "LicenseRef-Claude-Output",
+      "credits": [],
+      "sources": []
+    }
+  }
+}

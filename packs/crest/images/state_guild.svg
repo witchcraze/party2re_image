@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g stroke="#2A1B17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.5 2.5h11v5c0 3.6-2.3 5.6-5.5 7-3.2-1.4-5.5-3.4-5.5-7z" fill="#8E62C9"/>
+    <polygon points="8,3.9 9,6.42 11.71,6.59 9.62,8.33 10.29,10.96 8,9.5 5.71,10.96 6.38,8.33 4.29,6.59 7,6.42" fill="#F2B93B" stroke="none"/>
+  </g>
+</svg>
