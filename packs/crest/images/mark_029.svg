@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <g stroke="#2A1B17" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="8" cy="9.4" rx="5" ry="5.2" fill="#6BB344"/>
+    <path d="M5.6 6v7M8 5.2v9M10.4 6v7" fill="none" stroke="#3E7F43" stroke-width="0.9"/>
+    <g transform="rotate(0.0 8 3.6)">
+    <circle cx="8" cy="1.9" r="1.1" fill="#EE8FA8" stroke-width="0.6"/>
+    </g>
+    <g transform="rotate(72.0 8 3.6)">
+    <circle cx="8" cy="1.9" r="1.1" fill="#EE8FA8" stroke-width="0.6"/>
+    </g>
+    <g transform="rotate(144.0 8 3.6)">
+    <circle cx="8" cy="1.9" r="1.1" fill="#EE8FA8" stroke-width="0.6"/>
+    </g>
+    <g transform="rotate(216.0 8 3.6)">
+    <circle cx="8" cy="1.9" r="1.1" fill="#EE8FA8" stroke-width="0.6"/>
+    </g>
+    <g transform="rotate(288.0 8 3.6)">
+    <circle cx="8" cy="1.9" r="1.1" fill="#EE8FA8" stroke-width="0.6"/>
+    </g>
+    <circle cx="8" cy="3.6" r="0.9" fill="#F2B93B" stroke="none"/>
+  </g>
+</svg>

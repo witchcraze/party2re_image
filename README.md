@@ -11,7 +11,15 @@
 | Nano Banana（Antigravity） | gpt-image（ChatGPTのdot、Codex） |
 | [量産の手順 #7](https://github.com/witchcraze/party2re_image/issues/7) | [量産の手順 #12](https://github.com/witchcraze/party2re_image/issues/12) |
 
-どちらも制作中で、名前とIDは仮。party2reの管理者が、使うパックと優先順を選べる。
+この2つとは別に、16pxの記号だけのパックがある。どちらとも組み合わせて使える。
+
+| [crest（紋章としるし）](packs/crest/README.md) |
+| --- |
+| ![crestのコンセプトイメージ](packs/crest/concept.jpg) |
+| ギルドのマーク、部屋の状態、勲章 |
+| SVG（Claude） |
+
+どれも制作中で、名前とIDは仮。party2reの管理者が、使うパックと優先順を選べる。
 
 ## 構成
 
