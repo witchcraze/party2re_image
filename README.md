@@ -2,6 +2,19 @@
 
 [party2re](https://github.com/witchcraze/party2re) で使う画像を、アセットパックとして集めるリポジトリ。
 
+## パック
+
+| [lantern（夕暮れのランタン）](packs/lantern/README.md) | [sunflower（昼のひまわり）](packs/sunflower/README.md) |
+| --- | --- |
+| ![lanternのコンセプトイメージ](packs/lantern/concept.jpg) | ![sunflowerのコンセプトイメージ](packs/sunflower/concept.jpg) |
+| 夕暮れの町の、温かいドット絵風 | 明るい昼の、太い輪郭の絵本風 |
+| Nano Banana（Antigravity） | gpt-image（Codex） |
+| [量産の手順 #7](https://github.com/witchcraze/party2re_image/issues/7) | [量産の手順 #12](https://github.com/witchcraze/party2re_image/issues/12) |
+
+どちらも制作中で、名前とIDは仮。party2reの管理者が、使うパックと優先順を選べるようにする。
+
+## 構成
+
 ```text
 packs/<パックID>/
 ├── README.md      特徴、画風、ライセンス
@@ -24,7 +37,7 @@ LICENSES/          画像に付ける独自ライセンスの全文
 2. パックの `README.md` と `concept.jpg` を見て、画風を合わせる。作り方に迷ったら、[全体の流れ](methods/workflow.md)と[道具ごとの方法](methods/README.md)を見る。
 3. 画像を `images/`、作り方を `records/` に置いて、Pull Requestを送る。画像は1つのアセットIDにつき1枚。人物は160px、敵は320pxの正方形で、背景が透けたPNGにする。場所の背景は横長（16:9など）のJPEGにする。
 
-lanternの画像は、[#7](https://github.com/witchcraze/party2re_image/issues/7) の手順で少しずつ増やしている。
+1つのPull Requestで画像を加えるパックは1つだけにする（[パックの分け方](methods/workflow.md#複数のパックを並行して作る)）。
 
 ## 守ること
 

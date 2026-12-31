@@ -1,0 +1,11 @@
+The images of this production unit were generated with OpenAI's image model
+through Codex, and then scaled and converted. They were not drawn by a human.
+
+Use them under the terms that OpenAI sets for content generated with its
+services, as they apply to you. As of 2026-12-31 these include:
+
+- OpenAI Terms of Use: https://openai.com/policies/row-terms-of-use/
+- OpenAI Usage Policies: https://openai.com/policies/usage-policies/
+
+This project grants no rights beyond those terms and makes no statement on
+uses that they do not address. Read them before you use the images.
