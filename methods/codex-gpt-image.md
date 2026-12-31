@@ -17,9 +17,7 @@ ChatGPTのdotかCodexに頼み、付属の画像生成で描かせる。APIキ�
 
 - **順番**: まずdot自身に作らせ、dotの画像生成が上限に当たったら、Codexの作業に交代させる。同時には作らせない。手順はパックのIssueにある。
 - **枠**: 公式の説明では、Proなどの[dotとの会話は使用量の上限に数えず、dotがChatGPTやCodexで始めた作業は数える](https://learn.chatgpt.com/docs/dots#access)。Codexに交代した後は、普段の開発と同じ枠を使う。
-- **GitHub**: クラウドPCの `gh` は未ログインでも、dotのGitHub連携（API）で、blob、tree、commit、ブランチの更新、Pull Requestの作成ができる。dotがほかのリポジトリでこの経路を使った実績がある。画像はBase64で送るので、送った後にblobのSHAを `git hash-object` と照合する。
-
-このリポジトリで、Pull Requestまで通すことは、まだ試していない。
+- **GitHub**: クラウドPCの `gh` は未ログインでも、dotのGitHub連携（API）で、blob、tree、commit、ブランチの更新、Pull Requestの作成ができる。2026-12-31に、このリポジトリで44枚をこの経路で送り、3つのPull Requestまで通した。画像はBase64で送るので、送った後にblobのSHAを `git hash-object` と照合する。
 
 ## webの定期実行とCodex Cloud
 
@@ -78,7 +76,7 @@ codex exec --skip-git-repo-check -s workspace-write --effort low -i <concept.jpg
 - **余白**: 余白を指定しないと、足の輪郭が下の端にかかった。指定すると収まった。横に広い題材は中央に置かれ、下に約13%空くので、透明な余白の中で下へ動かす。
 - **背景**: 明るさは、色を具体的に書くとよく従う。暗い石板の色と書くと夜のようになり、「コンセプトと同じ暖かい昼の光」と書くと画風に合った。線は「太い輪郭の代わりに、隣の色より少し濃い細い線」と書くと細くなった。
 - **来歴の情報**: 元の画像にはC2PAが付き、`gpt-image` と書かれている。縮小すると残らない。
-- **上限**: 1回に何枚作れるかは、まだ分からない。上限になったら、回復まで呼ばない。
+- **上限**: dotは、1日で44枚を作っても上限に当たらなかった。どこで当たるかは、まだ分からない。上限になったら、回復まで呼ばない。
 
 ## 規約
 
