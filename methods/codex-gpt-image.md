@@ -20,11 +20,11 @@ ChatGPTのdotかCodexに頼み、付属の画像生成で描かせる。APIキ�
 - トークンは会話に書かず、クラウドPCの操作を引き取って（Take over）、自分で端末に入力する。
 
 ```sh
-gh auth login --hostname github.com --git-protocol https --with-token
+read -rs T && printf '%s' "$T" | gh auth login --hostname github.com --git-protocol https --with-token; unset T
 gh auth setup-git
 ```
 
-1行目の後にトークンを貼り、改行してから Ctrl+D を押す。
+1行目を実行してからトークンを貼り、Enterを押す。画面には何も出ない。
 
 クラウドPCからpushし、Pull Requestまで通すことは、まだ試していない。
 
