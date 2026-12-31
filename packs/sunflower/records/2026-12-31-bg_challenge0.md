@@ -38,3 +38,17 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_map1`: a sealed underground catacomb, a few closed stone sarcophagi and barred recesses, torch-like amber daylight from high vents, unlettered surfaces; floor: muted dusty mauve stone; indoors.
 - `bg_map2`: the interior of an ancient trap tower, a few visible square openings in far platforms and wooden ladders along the stone walls, broad continuous safe foreground floor; floor: warm muted brown stone; indoors.
 - `bg_map3`: a maze-like thick woodland with twisting paths among large trees, leafy archways and small mossy stones, clear warmly lit foreground; floor: muted ochre-green earth; outdoors.
+
+- `bg_map4`: a perilous grand stone labyrinth with wall-mounted blunt spiked gates and red crystal warning motifs in the back passage, clear open safe foreground, no blood; floor: muted rust-gray stone; indoors.
+- `bg_map5`: a mechanism-filled ancient temple, two large bronze gears and one stone lever on the rear wall beside a carved door, warm skylight; floor: warm medium ochre flagstones; indoors.
+- `bg_map6`: an ancient corridor with three different arched doors at the back, one blue, one green, one red, geometric motifs only with no text or symbols resembling numbers; floor: muted sandy brown tiles; indoors.
+- `bg_map7`: the INSIDE of an expansive underground magma cave; overhead orange basalt ceiling with rounded stalactites across the full top, wide distant lava stream with glowing amber reflections; enclosed cavern with no blue sky, no windows, no buildings, broad solid stone foreground; floor: muted red-brown basalt; outdoors.
+- `bg_map8`: a bewildering sunlit desert of rolling dunes and a distant ruined sandstone gate, shimmer represented by simple flat colored curves, no signage; floor: warm muted tan sand; outdoors.
+- `bg_map9`: a sealed magical stone cave with a large round stone door, a pair of pale violet crystals and an engraved unlettered ring, warm reflected light over the open foreground; floor: muted violet-gray flagstone; indoors.
+- `bg_map10`: a tower of sealed blades, side-view stone chamber with three large old swords held in stone alcoves by sealed gold bands, gentle amber skylight, no people; floor: muted tan-gray stone; indoors.
+- `bg_map11`: a long hall of trials with repeated ceremonial pillars and three elevated stone arches, pale gold relief patterns and soft bright daylight; floor: medium warm ochre stone; indoors.
+- `bg_map12`: a deep abyss corridor with a dark blue chasm beyond the far railing, stacked stone bridges fading into distance and warmly lit solid foreground; floor: muted slate-indigo stone; outdoors.
+- `bg_map13`: an illusion-magic hall with floating translucent geometric mirrors, violet columns and a gleaming circular portal in the rear wall, warm foreground light; floor: muted plum-gray tiles; indoors.
+- `bg_map14`: a sunken strait with the ruins of arched stone docks beneath shallow clear aqua water, distant submerged columns and simple schools of light beams only, no fish or creatures; broad dry-looking sandy level foreground; floor: muted teal-beige sand; outdoors.
+- `bg_map15`: a fortress of clockwork soldiers, an empty bronze and gray mechanical gate with cogs, pipes and rivets along the back wall, warm sunlit courtyard; floor: muted warm gray flagstones; outdoors.
+  - bg_map7: 初回は屋外になったので1回再生成し、洞窟天井を明確化。
