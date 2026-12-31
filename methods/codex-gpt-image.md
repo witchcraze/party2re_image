@@ -15,18 +15,11 @@ ChatGPTのdotかCodexに頼み、付属の画像生成で描かせる。APIキ�
 
 [dot](https://learn.chatgpt.com/docs/dots)は、自分のクラウドPCを持ち、決まった時刻の作業を続けられる。
 
-- **枠**: 公式の説明では、Proなどの[dotとの会話は使用量の上限に数えず、dotがChatGPTやCodexで始めた作業は数える](https://learn.chatgpt.com/docs/dots#access)。画像は、dot自身に作らせる。
-- **GitHub**: dotのクラウドPCは、初めは `gh` にログインしていない。このリポジトリだけに絞った、期限付きのFine-grained tokenを使う。権限は、ContentsとPull requestsの読み書きだけにする。
-- トークンは会話に書かず、クラウドPCの操作を引き取って（Take over）、自分で端末に入力する。
+- **順番**: まずdot自身に作らせ、dotの画像生成が上限に当たったら、Codexの作業に交代させる。同時には作らせない。手順はパックのIssueにある。
+- **枠**: 公式の説明では、Proなどの[dotとの会話は使用量の上限に数えず、dotがChatGPTやCodexで始めた作業は数える](https://learn.chatgpt.com/docs/dots#access)。Codexに交代した後は、普段の開発と同じ枠を使う。
+- **GitHub**: dotのクラウドPCから書き込めない場合だけ、このリポジトリに絞った、期限付きのFine-grained token（ContentsとPull requestsの読み書き）を入れる。会話には書かず、クラウドPCの操作を引き取って（Take over）、自分で入力する。
 
-```sh
-read -rs T && printf '%s' "$T" | gh auth login --hostname github.com --git-protocol https --with-token; unset T
-gh auth setup-git
-```
-
-1行目を実行してからトークンを貼り、Enterを押す。画面には何も出ない。
-
-クラウドPCからpushし、Pull Requestまで通すことは、まだ試していない。
+dotのクラウドPCからPull Requestまで通すことは、まだ試していない。
 
 ## webの定期実行とCodex Cloud
 
