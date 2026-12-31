@@ -1,5 +1,6 @@
 The images of this production unit were generated with OpenAI's image model
-through Codex, and then scaled and converted. They were not drawn by a human.
+through ChatGPT or Codex, and then scaled and converted. They were not drawn
+by a human.
 
 Use them under the terms that OpenAI sets for content generated with its
 services, as they apply to you. As of 2026-12-31 these include:

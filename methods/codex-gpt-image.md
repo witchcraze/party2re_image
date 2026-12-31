@@ -1,22 +1,41 @@
-# Codex + gpt-image
+# ChatGPTのdot、Codex + gpt-image
 
-Codexに頼み、付属の `image_gen` で描かせる。APIキーは要らず、ChatGPTの有料プランの枠を使う。モデルは[公式の説明](https://learn.chatgpt.com/docs/image-generation)では `gpt-image-2`。道具の応答と、画像の来歴の情報は、版を示さない。
+ChatGPTのdotかCodexに頼み、付属の画像生成で描かせる。APIキーは要らず、ChatGPTの有料プランで使える。モデルは[Codexの公式の説明](https://learn.chatgpt.com/docs/image-generation)では `gpt-image-2`。道具の応答は版を示さない。
 
-量産は、Issueの手順を読ませ、Pull Requestまで任せる。web版の定期実行を主に使う予定。
+量産は、Issueの手順を読ませ、Pull Requestまで任せる。**主に使うのはdot。**
+
+2026-12-31に、同じ題材（戦士、ナイトバット）を、手元のCodex CLI、dot、Codex Cloudで1枚ずつ作って比べた。画風、輪郭、40pxでの見分けやすさはほぼ同じで、どれも1254×1254の透過PNGだった。
 
 ## 必要なもの
 
 - ChatGPTの有料プラン。[無料プランでは使えず、画像を作ると枠の減りが平均3〜5倍速くなる](https://learn.chatgpt.com/docs/pricing)。
 - 任せる場合は、リポジトリを読み、ブランチをpushし、Pull Requestを出せるGitHubの権限。
 
-## web版に任せる
+## dotに任せる
 
-GitHubとの連携と、クラウドの環境で動くことは、利用者が確かめた。画像の生成からPull Requestまで通すことは、まだ試していない。
+[dot](https://learn.chatgpt.com/docs/dots)は、自分のクラウドPCを持ち、決まった時刻の作業を続けられる。
 
-- **リポジトリを設定で選べない。** Antigravityはリポジトリをプロジェクトとして指定できるが、web版の定期実行には、その欄がない。指示文でリポジトリのURLを渡し、`git clone` から始めさせる。文は、パックのIssueの「頼み方」にある。
-- 前の回の複製が残っているとは限らない。続きに要るものは、すべてIssue、Pull Request、`main` に置く。
-- [定期実行](https://learn.chatgpt.com/docs/automations)は、webの「Scheduled」で作る。毎回新しいチャットで始まる形にする。
-- 登録する前に、同じ文に「新しい画像は3枚まで」と足して手で1回実行し、透過画像のPull Requestまで出ることを確かめる。
+- **枠**: 公式の説明では、Proなどの[dotとの会話は使用量の上限に数えず、dotがChatGPTやCodexで始めた作業は数える](https://learn.chatgpt.com/docs/dots#access)。画像は、dot自身に作らせる。
+- **GitHub**: dotのクラウドPCは、初めは `gh` にログインしていない。このリポジトリだけに絞った、期限付きのFine-grained tokenを使う。権限は、ContentsとPull requestsの読み書きだけにする。
+- トークンは会話に書かず、クラウドPCの操作を引き取って（Take over）、自分で端末に入力する。
+
+```sh
+gh auth login --hostname github.com --git-protocol https --with-token
+gh auth setup-git
+```
+
+1行目の後にトークンを貼り、改行してから Ctrl+D を押す。
+
+クラウドPCからpushし、Pull Requestまで通すことは、まだ試していない。
+
+## webの定期実行とCodex Cloud
+
+| 動かし方 | GitHubの認証 |
+| --- | --- |
+| Codex Cloudの作業（チャットやdotから始める） | 渡される。`git push` には `git config --local credential.https://github.com.helper '!gh auth git-credential'` が要りそう |
+| webの「Scheduled」 | 渡されない。Codex Cloudの環境も選べない（[要望](https://github.com/openai/codex/issues/47660)） |
+
+webの「Scheduled」は使わない。GitHubのプラグインでは、[画像を文字に直して渡す必要がある](https://github.com/openai/codex/issues/45448)。
 
 ## 手元のCodex CLIに任せる
 
@@ -62,6 +81,7 @@ codex exec --skip-git-repo-check -s workspace-write --effort low -i <concept.jpg
 - **出力**: 人物と敵は1254×1254、背景は1672×941のPNG。元の大きさは1MBほど。
 - **透過**: 人物と敵の6枚は、どれも背景が完全に透けた。題材の内側は、透明度が253〜254になる。見た目には分からない。
 - **容量**: 縮小すると、人物は29〜39KB、敵は64〜107KB。
+- **向き**: `It faces left.` だけでは、正面に近くなりやすい。頭と体を画面の左へ向ける、と具体的に書く。
 - **余白**: 余白を指定しないと、足の輪郭が下の端にかかった。指定すると収まった。横に広い題材は中央に置かれ、下に約13%空くので、透明な余白の中で下へ動かす。
 - **背景**: 明るさは、色を具体的に書くとよく従う。暗い石板の色と書くと夜のようになり、「コンセプトと同じ暖かい昼の光」と書くと画風に合った。線は「太い輪郭の代わりに、隣の色より少し濃い細い線」と書くと細くなった。
 - **来歴の情報**: 元の画像にはC2PAが付き、`gpt-image` と書かれている。縮小すると残らない。

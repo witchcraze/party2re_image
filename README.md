@@ -8,7 +8,7 @@
 | --- | --- |
 | ![lanternのコンセプトイメージ](packs/lantern/concept.jpg) | ![sunflowerのコンセプトイメージ](packs/sunflower/concept.jpg) |
 | 夕暮れの町の、温かいドット絵風 | 明るい昼の、太い輪郭の絵本風 |
-| Nano Banana（Antigravity） | gpt-image（Codex） |
+| Nano Banana（Antigravity） | gpt-image（ChatGPTのdot、Codex） |
 | [量産の手順 #7](https://github.com/witchcraze/party2re_image/issues/7) | [量産の手順 #12](https://github.com/witchcraze/party2re_image/issues/12) |
 
 どちらも制作中で、名前とIDは仮。party2reの管理者が、使うパックと優先順を選べるようにする。
