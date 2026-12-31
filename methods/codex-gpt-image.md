@@ -17,9 +17,9 @@ ChatGPTのdotかCodexに頼み、付属の画像生成で描かせる。APIキ�
 
 - **順番**: まずdot自身に作らせ、dotの画像生成が上限に当たったら、Codexの作業に交代させる。同時には作らせない。手順はパックのIssueにある。
 - **枠**: 公式の説明では、Proなどの[dotとの会話は使用量の上限に数えず、dotがChatGPTやCodexで始めた作業は数える](https://learn.chatgpt.com/docs/dots#access)。Codexに交代した後は、普段の開発と同じ枠を使う。
-- **GitHub**: dotのクラウドPCから書き込めない場合だけ、このリポジトリに絞った、期限付きのFine-grained token（ContentsとPull requestsの読み書き）を入れる。会話には書かず、クラウドPCの操作を引き取って（Take over）、自分で入力する。
+- **GitHub**: クラウドPCの `gh` は未ログインでも、dotのGitHub連携（API）で、blob、tree、commit、ブランチの更新、Pull Requestの作成ができる。dotがほかのリポジトリでこの経路を使った実績がある。画像はBase64で送るので、送った後にblobのSHAを `git hash-object` と照合する。
 
-dotのクラウドPCからPull Requestまで通すことは、まだ試していない。
+このリポジトリで、Pull Requestまで通すことは、まだ試していない。
 
 ## webの定期実行とCodex Cloud
 
@@ -28,7 +28,7 @@ dotのクラウドPCからPull Requestまで通すことは、まだ試してい
 | Codex Cloudの作業（チャットやdotから始める） | 渡される。`git push` には `git config --local credential.https://github.com.helper '!gh auth git-credential'` が要りそう |
 | webの「Scheduled」 | 渡されない。Codex Cloudの環境も選べない（[要望](https://github.com/openai/codex/issues/47660)） |
 
-webの「Scheduled」は使わない。GitHubのプラグインでは、[画像を文字に直して渡す必要がある](https://github.com/openai/codex/issues/45448)。
+webの「Scheduled」は使わない。GitHubのプラグインはつながるが、[無人の実行では書き込みが拒否されることがある](https://github.com/openai/codex/issues/52872)という報告がある。
 
 ## 手元のCodex CLIに任せる
 
