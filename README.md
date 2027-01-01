@@ -13,9 +13,9 @@
 
 次の2つは、作り始めたところ。
 
-| [morningglory（朝のあさがお）](packs/morningglory/README.md) | [moonflower（月夜のよるがお）](packs/moonflower/README.md) |
+| [dewdrop（朝のしずく）](packs/dewdrop/README.md) | [moonflower（月夜のよるがお）](packs/moonflower/README.md) |
 | --- | --- |
-| ![morninggloryのコンセプトイメージ](packs/morningglory/concept.jpg) | ![moonflowerのコンセプトイメージ](packs/moonflower/concept.jpg) |
+| ![dewdropのコンセプトイメージ](packs/dewdrop/concept.jpg) | ![moonflowerのコンセプトイメージ](packs/moonflower/concept.jpg) |
 | 日の出直後の町の、みずみずしい高精細ドット絵 | 月夜のゴシックな町の、妖しく優美な高精細ドット絵 |
 | gpt-image（ChatGPTのdot、Codex） | gpt-image（ChatGPTのdot、Codex） |
 | 量産の手順 [#60](https://github.com/witchcraze/party2re_image/issues/60) | 量産の手順 [#61](https://github.com/witchcraze/party2re_image/issues/61) |
