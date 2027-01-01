@@ -22,3 +22,12 @@ Every design is original and resembles no existing game, film, brand or characte
 - bg_challenge5: an empty riverside festival viewing spot, fading small fireworks in the distant rosy pre-sunrise sky, still river and lantern posts beyond Ground: pale muted tan riverbank.
 
 全6枚、無人・朝の光・前景の視認性を確認。
+
+- bg_challenge6: the inside of a heavy iron fortress training yard, thick steel portcullis, massive riveted steel buttresses, tiny amber dawn light slipping through high slits Ground: muted steel grey stone.
+- bg_challenge7: a splendid empty royal arena, sandstone amphitheater seats and carved royal emblems on rear wall, sunlit pale stone Ground: light warm beige packed sand.
+- bg_challenge8: a grand imperial arena with obsidian and pale gold tiers, sculpted monumental columns and blue gem inlay, no spectators, brighter than a dungeon but imposing Ground: subdued golden-grey stone arena floor.
+- bg_dungeon2: an ancient underground passage with moss on cracked stone columns, dawn mist filtering through roof fissures and a few fern clusters at the edges Ground: muted green-grey stone.
+- bg_dungeon3: a deep volcanic underground corridor, glowing magma beyond distant dark rock pillars, quiet warm illumination with pale gold reflections Ground: muted dark terracotta basalt.
+- bg_map0: an underground maze of squat stone walls and a few square passages across the rear, faint sunrise from ventilation shaft above Ground: smooth muted slate-grey flagstones.
+
+無人、前景の広さ・朝の光・場所の差を確認。
