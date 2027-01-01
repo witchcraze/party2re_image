@@ -46,3 +46,16 @@ Every design is original and resembles no existing game, film, brand or characte
 - bg_map12: a wide abyssal passage bordered by deep black chasms beyond the playable stage, giant rough stone arches disappearing into faint pale dawn mist, no invented scenery Ground: plain cool grey rock floor.
 
 全12枚、場所の形状と色、無人の舞台を確認。bg_map3の木立等は背景中の自然物として使用。
+
+- bg_map13: a large hall of phantom spirits, circular pale violet luminous patterns confined to floor at distant rear, tall twisted rock columns and quiet dawn-mist, no spirits or figures Ground: muted violet-grey plain floor.
+- bg_map14: a drowned strait, an empty reef-side chamber with submerged ruins framed by underwater kelp, turquoise filtered sunrise rays overhead and rippling distant water, no fish Ground: muted aqua-grey seabed.
+- bg_map15: a fortress of mechanical sentries, empty industrial courtyard with brass pipes, iron gear doors, rust-colored steel walls, soft dawn from high vents, no robots Ground: desaturated medium grey metal panels.
+- bg_map16: a natural crystal mine horizontal passage, rough basalt walls and distinct clustered clear quartz crystals at the rear, a few unobtrusive unused supports; pale morning light from a distant shaft, not architecture Ground: muted pale cool slate rock.
+- bg_map16_amethyst: the same crystal mine passage, replacing only the clear quartz crystal clusters with rich purple amethyst crystal clusters, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
+- bg_map16_emerald: the same crystal mine passage, replacing only quartz crystal clusters with saturated emerald green crystals, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
+- bg_map16_gibeon: the same crystal mine passage, replacing only quartz crystal clusters with angular metallic grey meteorite fragments, subtle crystalline crosshatching, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
+- bg_map16_ruby: the same crystal mine passage, replacing only quartz crystal clusters with clear crimson ruby-colored crystals, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
+- bg_map16_sapphire: the same crystal mine passage, replacing only quartz crystal clusters with deep clear cobalt sapphire blue crystals, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
+- bg_map16_topaz: the same crystal mine passage, replacing only quartz crystal clusters with golden yellow topaz crystals, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
+
+鉱山7種の同一構図・宝石の色と材質の差を確認。全10枚、規定JPEG、無人の舞台。
