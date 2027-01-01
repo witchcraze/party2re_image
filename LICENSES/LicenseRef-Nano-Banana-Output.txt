@@ -1,14 +1,17 @@
 The images of this production unit were generated with Google's Nano Banana
-image model through Antigravity, and then cut out, scaled and converted.
-They were not drawn by a human.
+image model, through Antigravity or the Gemini API, and then cut out, scaled
+and converted. They were not drawn by a human.
 
 Use them under the terms that Google sets for content generated with its
-services, as they apply to you. As of 2026-12-30 these include:
+services, as they apply to you. As of 2027-01-01 these include:
 
 - Google Terms of Service: https://policies.google.com/terms
 - Generative AI Prohibited Use Policy:
   https://policies.google.com/terms/generative-ai/use-policy
-- Google Antigravity Terms: https://antigravity.google/terms
+- Google Antigravity Terms, for images made through Antigravity:
+  https://antigravity.google/terms
+- Gemini API Additional Terms of Service, for images made through the API:
+  https://ai.google.dev/gemini-api/terms
 
 This project grants no rights beyond those terms and makes no statement on
 uses that they do not address. Read them before you use the images.
