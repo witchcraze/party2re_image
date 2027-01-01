@@ -59,3 +59,12 @@ Every design is original and resembles no existing game, film, brand or characte
 - bg_map16_topaz: the same crystal mine passage, replacing only quartz crystal clusters with golden yellow topaz crystals, same geology and composition Ground: muted pale cool slate rock. (系列参照: bg_map16.jpg)
 
 鉱山7種の同一構図・宝石の色と材質の差を確認。全10枚、規定JPEG、無人の舞台。
+
+- bg_map17: an ancient king's burial hall with giant sandstone pillars carved with geometric bands, single closed gold-stone sarcophagus on a rear dais, warm sunrise shaft through ceiling Ground: muted pale sandstone floor.
+- bg_map17_under: an even deeper royal tomb, dark roughly hewn sandstone passages, recessed sealed niches and a subdued golden shaft far in the rear, no skulls or figures Ground: muted dim ochre stone floor.
+- bg_stage0: a cheerful vast open meadow with rolling green hills, scattered round shrubs far in the background, clear rosy sunrise and no structures, no monsters Ground: plain soft spring-green grass.
+- bg_stage1: an enchanted mushroom forest, towering russet and pale purple mushroom caps and tree trunks in the background, hazy early sunlight filtered through canopy, no people Ground: smooth muted mossy soil.
+- bg_stage2: the deserted haunted castle's weathered stone courtyard, broken windows, gloomy crenellations and bare trees in mist behind the scene, no castle from concept copied Ground: cool muted grey courtyard stones.
+- bg_stage3: a sea cave with naturally curved rock walls and distant blue ocean framed by a broad opening, sunrise over water, rough rocks at sides Ground: plain damp sandy floor.
+
+全40枚と既存背景を比較、場所・朝光・前景・無人を確認。規格、SHA照合。品質によるスキップなし。
