@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "id": "dewdrop",
+  "name": "朝のしずく",
+  "units": {
+    "all": {
+      "methods": [
+        "ai"
+      ],
+      "tools": [
+        "ChatGPT",
+        "Codex"
+      ],
+      "models": [
+        "gpt-image"
+      ],
+      "creator": "witchcraze",
+      "license": "LicenseRef-OpenAI-Image-Output",
+      "credits": [],
+      "sources": []
+    }
+  }
+}

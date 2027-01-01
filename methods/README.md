@@ -8,6 +8,7 @@
 | --- | --- |
 | [antigravity-web](antigravity-web.md) | Web版のAntigravityに任せて、多くの画像を作る |
 | [codex-gpt-image](codex-gpt-image.md) | ChatGPTのdotかCodexに任せて、透過画像を作る |
+| [batch-gpt-image](batch-gpt-image.md) | dotかCodexに、多くの画像をPull Requestまで任せる |
 | [agy-nano-banana](agy-nano-banana.md) | 手元のAIエージェントから、少しずつ作る |
 
 ## どの環境でも動くように書く
