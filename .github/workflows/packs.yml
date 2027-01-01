@@ -1,18 +1,12 @@
 # Checks what AGENTS.md asks of every pack: a record and one licence for each picture, and one pack per pull request.
 # Then puts each pack together and has party2re check it as its server would.
-# Started by hand on main, it also publishes one pack, from the very files that passed.
+# A tag like sunflower-0.1.0 also publishes that pack, from the very files that passed.
 name: packs
 on:
   pull_request:
   push:
     branches: [main]
-  workflow_dispatch:
-    inputs:
-      pack:
-        description: The pack to publish, under the version in its pack.json
-        type: choice
-        options: [sunflower, crest, lantern]
-        required: true
+    tags: ["*-[0-9]+.[0-9]+.[0-9]+"]
 permissions:
   contents: read
 jobs:
@@ -87,36 +81,38 @@ jobs:
           done
       # A published version never changes. This is checked here and not in the next job, so that "Re-run failed jobs" can finish a
       # publication that stopped halfway: it repeats the same commit and the same files.
-      - name: Refuse a version that is already published
-        if: github.event_name == 'workflow_dispatch'
+      - name: Refuse a tag that does not fit or is already published
+        if: github.ref_type == 'tag'
         env:
-          PACK: ${{ inputs.pack }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          version=$(jq -r .version "dist/$PACK/pack.json")
-          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::$PACK: version '$version' is not like 1.2.3"; exit 1; }
-          tags=$(git ls-remote --tags origin "refs/tags/$PACK-$version")
-          [ -z "$tags" ] || { echo "::error::$PACK $version is already published. Raise the version in packs/$PACK/pack.json first."; exit 1; }
+          pack=${GITHUB_REF_NAME%-*}
+          version=$(jq -r .version "dist/$pack/pack.json")
+          [ "$pack-$version" = "$GITHUB_REF_NAME" ] || { echo "::error::The tag is $GITHUB_REF_NAME, but packs/$pack/pack.json says $version"; exit 1; }
+          git merge-base --is-ancestor HEAD origin/main || { echo "::error::$GITHUB_REF_NAME is not on main"; exit 1; }
+          published=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName --jq '.[].tagName')
+          ! grep -qxF -- "$GITHUB_REF_NAME" <<< "$published" || { echo "::error::$GITHUB_REF_NAME is already published. Raise the version first."; exit 1; }
+          echo "PACK=$pack" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v7
-        if: github.event_name == 'workflow_dispatch'
+        if: github.ref_type == 'tag'
         with:
           name: pack
-          path: dist/${{ inputs.pack }}
+          path: dist/${{ env.PACK }}
           if-no-files-found: error
   publish:
     needs: check
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: github.ref_type == 'tag'
     runs-on: ubuntu-latest
     permissions:
       contents: write
       packages: write
     env:
       GH_TOKEN: ${{ github.token }}
-      PACK: ${{ inputs.pack }}
     steps:
       - uses: actions/download-artifact@v8
         with:
           name: pack
-          path: ${{ inputs.pack }}
+          path: files
       - uses: docker/setup-buildx-action@v4
       - uses: docker/login-action@v4
         with:
@@ -125,7 +121,8 @@ jobs:
           password: ${{ github.token }}
       - name: Publish the container image, then the release with the same files as a zip
         run: |
-          version=$(jq -r .version "$PACK/pack.json"); name=$(jq -r .name "$PACK/pack.json"); licence=$(jq -r .units.all.license "$PACK/pack.json")
+          PACK=${GITHUB_REF_NAME%-*}; version=${GITHUB_REF_NAME##*-}; mv files "$PACK"
+          name=$(jq -r .name "$PACK/pack.json"); licence=$(jq -r .units.all.license "$PACK/pack.json")
           image="ghcr.io/$GITHUB_REPOSITORY_OWNER/party2re-pack-$PACK:$version"
           printf 'FROM scratch\nCOPY . /\n' > Dockerfile
           docker buildx build --push --platform linux/amd64,linux/arm64 --file Dockerfile --tag "$image" --metadata-file built.json \
@@ -142,5 +139,5 @@ jobs:
             "- コンテナイメージ: \`$image@$digest\`" \
             "- 同じ内容のzipのSHA-256: \`$sum\`" \
             "ライセンスの全文と規約への案内は、パックの中の \`LICENSE.txt\` と \`pack.json\` にある。作り方は[記録](https://github.com/$GITHUB_REPOSITORY/tree/$GITHUB_SHA/packs/$PACK/records)を見る。" > notes.md
-          gh release create "$PACK-$version" "$PACK-$version.zip" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest=false \
+          gh release create "$PACK-$version" "$PACK-$version.zip" --repo "$GITHUB_REPOSITORY" --verify-tag --latest=false \
             --title "$name（$PACK） $version" --notes-file notes.md

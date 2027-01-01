@@ -78,10 +78,8 @@ party2reの[画像の一覧と形式](https://github.com/witchcraze/party2re/tre
 公開の手順:
 
 1. `pack.json` の `version` を上げるPull Requestを取り込む。最初の版は、書いてある版のままでよい。
-2. Actionsの [packs](https://github.com/witchcraze/party2re_image/actions/workflows/packs.yml) で「Run workflow」を押し、`main` のまま、パックを選ぶ。検査に通ると、コンテナイメージ `ghcr.io/witchcraze/party2re-pack-<パックID>:<版>` と、同じ内容のzipを付けたReleaseができる。同じ版は2度公開できない。途中で失敗したら、「Re-run failed jobs」で続きから終わらせる。
+2. `main` のコミットに、タグ `<パックID>-<版>`（例: `sunflower-0.1.0`）を付けてpushする。検査に通ると、コンテナイメージ `ghcr.io/witchcraze/party2re-pack-<パックID>:<版>` と、同じ内容のzipを付けたReleaseができる。同じ版は2度公開できない。途中で失敗したら、「Re-run failed jobs」で続きから終わらせる。
 3. パックを初めて公開したときは、GitHubのパッケージの設定で「Public」になっているかを見て、違えば変える。
-
-新しいパックを公開するには、先に `.github/workflows/packs.yml` の `options` にIDを加える。
 
 ## 1つのパックで揃えるもの
 
