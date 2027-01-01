@@ -49,6 +49,8 @@ jobs:
       - name: Put the packs together
         run: |
           shopt -s nullglob
+          version=0.0.0
+          [ "$GITHUB_REF_TYPE" != tag ] || version=${GITHUB_REF_NAME##*-}
           for pack in packs/*/; do
             name=$(basename "$pack"); out="dist/$name"
             mkdir -p "$out/images"
@@ -57,9 +59,9 @@ jobs:
             grep -qwF -- "$licence" "$pack/README.md" || { echo "::error::$name: pack.json and README.md name different licences"; exit 1; }
             (cd "$out" && ls images) | jq -Rn '[inputs | {key: sub("\\.[^.]*$"; ""), value: {file: ("images/" + .), unit: "all"}}] | from_entries' > images.json
             jq --slurpfile images images.json --rawfile text "LICENSES/$licence.txt" \
-              --arg id "$name" --arg date "$(git log -1 --format=%cs -- "$pack"images)" \
+              --arg id "$name" --arg version "$version" --arg date "$(git log -1 --format=%cs -- "$pack"images)" \
               --arg record "https://github.com/$GITHUB_REPOSITORY/tree/$(git rev-parse HEAD)/packs/$name/records" \
-              '.id = $id | .images = $images[0] | .units.all += {license_text: $text, date: $date, record: $record}' \
+              '.id = $id | .version = $version | .images = $images[0] | .units.all += {license_text: $text, date: $date, record: $record}' \
               "$pack/pack.json" > "$out/pack.json"
             cp "LICENSES/$licence.txt" "$out/LICENSE.txt"
           done
@@ -81,17 +83,19 @@ jobs:
           done
       # A published version never changes. This is checked here and not in the next job, so that "Re-run failed jobs" can finish a
       # publication that stopped halfway: it repeats the same commit and the same files.
-      - name: Refuse a tag that does not fit or is already published
+      - name: Refuse a tag that names no pack, is not on main or is not the newest version
         if: github.ref_type == 'tag'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           pack=${GITHUB_REF_NAME%-*}
-          version=$(jq -r .version "dist/$pack/pack.json")
-          [ "$pack-$version" = "$GITHUB_REF_NAME" ] || { echo "::error::The tag is $GITHUB_REF_NAME, but packs/$pack/pack.json says $version"; exit 1; }
+          [ -d "packs/$pack" ] || { echo "::error::There is no pack $pack"; exit 1; }
           git merge-base --is-ancestor HEAD origin/main || { echo "::error::$GITHUB_REF_NAME is not on main"; exit 1; }
           published=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 --json tagName --jq '.[].tagName')
-          ! grep -qxF -- "$GITHUB_REF_NAME" <<< "$published" || { echo "::error::$GITHUB_REF_NAME is already published. Raise the version first."; exit 1; }
+          ! grep -qxF -- "$GITHUB_REF_NAME" <<< "$published" || { echo "::error::$GITHUB_REF_NAME is already published. Use the next version."; exit 1; }
+          # "latest" would otherwise go back to older pictures.
+          newest=$({ grep -E -- "^$pack-[0-9.]+$" <<< "$published" || true; echo "$GITHUB_REF_NAME"; } | sort -V | tail -n 1)
+          [ "$newest" = "$GITHUB_REF_NAME" ] || { echo "::error::$newest is already published, which is newer"; exit 1; }
           echo "PACK=$pack" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v7
         if: github.ref_type == 'tag'
@@ -123,9 +127,9 @@ jobs:
         run: |
           PACK=${GITHUB_REF_NAME%-*}; version=${GITHUB_REF_NAME##*-}; mv files "$PACK"
           name=$(jq -r .name "$PACK/pack.json"); licence=$(jq -r .units.all.license "$PACK/pack.json")
-          image="ghcr.io/$GITHUB_REPOSITORY_OWNER/party2re-pack-$PACK:$version"
+          image="ghcr.io/$GITHUB_REPOSITORY_OWNER/party2re-pack-$PACK"
           printf 'FROM scratch\nCOPY . /\n' > Dockerfile
-          docker buildx build --push --platform linux/amd64,linux/arm64 --file Dockerfile --tag "$image" --metadata-file built.json \
+          docker buildx build --push --platform linux/amd64,linux/arm64 --file Dockerfile --tag "$image:$version" --tag "$image:latest" --metadata-file built.json \
             --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
             --label "org.opencontainers.image.revision=$GITHUB_SHA" \
             --label "org.opencontainers.image.version=$version" \
@@ -136,7 +140,7 @@ jobs:
           zip -qr "$PACK-$version.zip" "$PACK"
           sum=$(sha256sum "$PACK-$version.zip" | cut -d' ' -f1)
           printf '%s\n\n' "party2re用のアセットパック「$name」 $version。画像は$(jq '.images | length' "$PACK/pack.json")枚。" \
-            "- コンテナイメージ: \`$image@$digest\`" \
+            "- コンテナイメージ: \`$image:$version@$digest\`" \
             "- 同じ内容のzipのSHA-256: \`$sum\`" \
             "ライセンスの全文と規約への案内は、パックの中の \`LICENSE.txt\` と \`pack.json\` にある。作り方は[記録](https://github.com/$GITHUB_REPOSITORY/tree/$GITHUB_SHA/packs/$PACK/records)を見る。" > notes.md
           gh release create "$PACK-$version" "$PACK-$version.zip" --repo "$GITHUB_REPOSITORY" --verify-tag --latest=false \
