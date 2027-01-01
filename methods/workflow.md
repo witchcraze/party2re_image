@@ -4,7 +4,7 @@
 
 ## 1. 使われ方を知る
 
-party2reの[画像の一覧と形式](https://github.com/witchcraze/party2re/tree/main/docs/assets)と[表示寸法](https://github.com/witchcraze/party2re/blob/main/docs/architecture/browser-client.md#images)を見る。人物は40px前後で表示される。大きな絵で魅力的でも、縮むと細部は消える。
+party2reの[画像の一覧と形式](https://github.com/witchcraze/party2re/tree/main/docs/assets)と[表示寸法](https://github.com/witchcraze/party2re/blob/main/docs/style.md#画像)を見る。人物は40px前後で表示される。大きな絵で魅力的でも、縮むと細部は消える。
 
 ## 2. コンセプトイメージを決める
 
@@ -73,7 +73,15 @@ party2reの[画像の一覧と形式](https://github.com/witchcraze/party2re/tre
 - `0.1.1` のように3番目の数字を上げる: すでにある画像だけを直した。
 - `1.0.0`: party2reの一覧のうち、そのパックで作ると決めた画像がそろった。
 
-公開した版の中身は、後から変えない。
+公開した版の中身と、公開したパックのIDは、後から変えない。
+
+公開の手順:
+
+1. `pack.json` の `version` を上げるPull Requestを取り込む。最初の版は、書いてある版のままでよい。
+2. Actionsの [packs](https://github.com/witchcraze/party2re_image/actions/workflows/packs.yml) で「Run workflow」を押し、`main` のまま、パックを選ぶ。検査に通ると、コンテナイメージ `ghcr.io/witchcraze/party2re-pack-<パックID>:<版>` と、同じ内容のzipを付けたReleaseができる。同じ版は2度公開できない。途中で失敗したら、「Re-run failed jobs」で続きから終わらせる。
+3. パックを初めて公開したときは、GitHubのパッケージの設定で「Public」になっているかを見て、違えば変える。
+
+新しいパックを公開するには、先に `.github/workflows/packs.yml` の `options` にIDを加える。
 
 ## 1つのパックで揃えるもの
 

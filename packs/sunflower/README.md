@@ -1,6 +1,6 @@
 # sunflower（昼のひまわり）
 
-絵本のような、明るい昼のパック。名前とIDは仮で、公開するまで変えられる。画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
+絵本のような、明るい昼のパック。画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
 
 ![コンセプトイメージ](concept.jpg)
 
