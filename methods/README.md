@@ -7,6 +7,7 @@
 | 方法 | 向いている場面 |
 | --- | --- |
 | [antigravity-web](antigravity-web.md) | Web版のAntigravityに任せて、多くの画像を作る |
+| [gemini-api-nano-banana](gemini-api-nano-banana.md) | 費用を払い、Gemini APIで多くの画像を一度に作る |
 | [codex-gpt-image](codex-gpt-image.md) | ChatGPTのdotかCodexに任せて、透過画像を作る |
 | [batch-gpt-image](batch-gpt-image.md) | dotかCodexに、多くの画像をPull Requestまで任せる |
 | [agy-nano-banana](agy-nano-banana.md) | 手元のAIエージェントから、少しずつ作る |
