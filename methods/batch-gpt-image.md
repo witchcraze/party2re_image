@@ -29,6 +29,7 @@ Codexに交代するのは、上限に当たったときだけ。ほかの失敗
 7. 次の大きさに縮小し、`packs/<パック>/images/` に置く。縮小はなめらかに行い、透過を保つ。切り抜きや色の補正はしない。縮小する前の画像は載せない。
    - 人物、品物、家（`job_`、`chr_`、`item_`、`house_`）: 160×160のPNG。`<ID>.png`
    - 敵（`mon_`）: 320×320のPNG。`<ID>.png`
+   - 人物に重ねる絵（`effect_`）: 240×240のPNG。`<ID>.png`
    - 背景（`bg_`）: 1344×756、品質85のJPEG。`<ID>.jpg`。生成されたままの寸法では、party2reの検査に落ちる
    - 横に広い敵で、下が5%より空いたら、絵を透明な余白の中で下へ動かす
 8. 記録を `packs/<パック>/records/<日付>-<最初のID>.md` に書く。日付、道具とモデル、参照した画像、ID、ライセンスと、使った指示文を書く。型と画風の文は1回だけ書き、IDごとには、差し込んだ見た目の文だけを書く。
@@ -82,6 +83,16 @@ Subject, in exactly the style of the reference: <見た目を英語で>
 ```text
 It is seen in three-quarter view from the front, slightly from above, as one compact object. Nobody is in the picture.
 ```
+
+### 人物に重ねる絵
+
+```text
+Square picture on a genuinely transparent background (PNG with alpha), with no ground, shadow or backdrop. One single effect, a layer of a game sprite: a person, who is not in the picture, will stand in the middle of the lower part. There is no person, creature or face in it. Gaps between the shapes are fully transparent too, and nothing is cut off at the edges.
+Effect, in exactly the style of the reference: <見た目を英語で>
+<パックのREADMEの「画風の文」の、人物の頭身の文を除いたもの>
+```
+
+できたら、同じパックの細い人物と幅の広い人物に、上の大きさと位置で重ねて見る。
 
 ### 2枚目の参照画像があるとき
 
