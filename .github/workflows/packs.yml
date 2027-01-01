@@ -52,6 +52,8 @@ jobs:
           version=0.0.0
           [ "$GITHUB_REF_TYPE" != tag ] || version=${GITHUB_REF_NAME##*-}
           for pack in packs/*/; do
+            images=("$pack"images/*)
+            [ ${#images[@]} -gt 0 ] || continue # a new pack starts without pictures
             name=$(basename "$pack"); out="dist/$name"
             mkdir -p "$out/images"
             cp "$pack"images/* "$out/images/"

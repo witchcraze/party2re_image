@@ -11,7 +11,16 @@
 | Nano Banana（Antigravity） | gpt-image（ChatGPTのdot、Codex） |
 | [量産の手順 #7](https://github.com/witchcraze/party2re_image/issues/7) | [量産の手順 #12](https://github.com/witchcraze/party2re_image/issues/12) |
 
-この2つとは別に、16pxの記号だけのパックがある。どちらとも組み合わせて使える。
+次の2つは、作り始めたところ。
+
+| [morningglory（朝のあさがお）](packs/morningglory/README.md) | [moonflower（月夜のよるがお）](packs/moonflower/README.md) |
+| --- | --- |
+| ![morninggloryのコンセプトイメージ](packs/morningglory/concept.jpg) | ![moonflowerのコンセプトイメージ](packs/moonflower/concept.jpg) |
+| 日の出直後の町の、みずみずしい高精細ドット絵 | 月夜のゴシックな町の、妖しく優美な高精細ドット絵 |
+| gpt-image（ChatGPTのdot、Codex） | gpt-image（ChatGPTのdot、Codex） |
+| 量産の手順 [#60](https://github.com/witchcraze/party2re_image/issues/60) | 量産の手順 [#61](https://github.com/witchcraze/party2re_image/issues/61) |
+
+これらとは別に、16pxの記号だけのパックがある。どれとも組み合わせて使える。
 
 | [crest（紋章としるし）](packs/crest/README.md) |
 | --- |
@@ -19,7 +28,7 @@
 | ギルドのマーク、部屋の状態、勲章 |
 | SVG（Claude） |
 
-画像はまだ足している途中。名前とIDは変えない。party2reの管理者が、使うパックと優先順を選べる。
+画像はまだ足している途中。公開したパックの名前とIDは変えない。party2reの管理者が、使うパックと優先順を選べる。
 
 ## 構成
 
