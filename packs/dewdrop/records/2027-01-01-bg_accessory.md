@@ -52,4 +52,16 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_event`: a festive town square, an empty decorated performance platform, colorful garlands and two striped booths in the background, dawn mist; no fortified gate or castle / 地面: warm muted tan stone paving
 - `bg_event1`: an outdoor traveling merchants' market with two plain cloth stalls, one displaying pottery and the other baskets, open rural valley beyond, fresh sunrise, no town gate, walls, flags or foreground flowers / 地面: muted ochre packed earth
 - `bg_exile`: a weighty circular court hall with a raised empty adjudicator's chair and two symmetrical benches, pale warm light entering through austere high windows / 地面: muted warm gray stone floor
+- `bg_event2`: the same rural traveling merchants' market as the second reference, changed only by adding a third cloth stall displaying folded textiles, slightly more goods, same valley and dawn light / 2枚目: bg_event1.jpg / 地面: muted ochre packed earth
+- `bg_event3`: the same rural traveling merchants' market as the second reference, changed only by adding several more stalls with colorful fabrics and cookware, a fuller market but nobody present, same valley and dawn light / 2枚目: bg_event1.jpg / 地面: muted ochre packed earth
+- `bg_farm`: an empty farm pasture with low wooden fences, a small stable and distant green hills, early morning mist over grass, no animals / 地面: muted pale olive grass
+- `bg_fortress`: the interior courtyard of a remote rugged military fortress, solid stone parapets, a plain wooden supply rack and iron portcullis far to one side, no twin-tower gate or palace / 地面: mid-tone muted gray stone
+- `bg_free`: an open flea market clearing with a few simple low cloth-covered tables holding assorted used pots, tools and baskets, dawn across a quiet grove, no flags or buildings / 地面: muted light brown earth
+- `bg_gem_store`: a refined gem merchant interior with small glass cases of colorful cut stones, polishing tools and a scale, cream walls and clear morning light / 地面: muted rose-grey tile
+- `bg_god`: a celestial cloud temple, graceful ivory columns supporting a small open shrine, soft sunrise above a sea of clouds, faint gold architectural accents and no palace / 地面: pale muted ivory-blue stone
+- `bg_goods`: a home furnishing and household goods shop, one chair, folded rugs and pottery displayed on wooden shelving, warm morning window / 地面: mid-tone honey wood
+- `bg_grave`: a quiet old cemetery with a few weathered blank gravestones and a low stone wall in mist, sparse cypress trees, pale dawn / 地面: muted gray-green grass and earth
+- `bg_helper`: a modest adventurer help-desk room, low wooden reception counter with a small brass service bell, plain shelf with closed boxes, morning light / 地面: muted warm grey planks
+- `bg_item`: a small general item shop with shelves of corked potions, folded cloth, jars and sacks, wooden counter at back, plain morning sunlit interior / 地面: warm muted oak floor
+- `bg_job_change`: a guild training chamber containing a weapon rack, practice dummy made of simple bound straw without a face, small robe stand and bare floor, morning light / 地面: muted beige-gray flagstones
 
