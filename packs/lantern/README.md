@@ -29,7 +29,7 @@ Every design is original and resembles no existing game, film, brand or characte
 
 | 揃えるもの | このパック |
 | --- | --- |
-| 作成経路 | GoogleのNano Banana（Antigravity）によるAI生成 |
+| 作成経路 | GoogleのNano Banana（AntigravityかGemini API）によるAI生成 |
 | ライセンス | [LicenseRef-Nano-Banana-Output](../../LICENSES/LicenseRef-Nano-Banana-Output.txt) |
 | 作者 | witchcraze |
 
