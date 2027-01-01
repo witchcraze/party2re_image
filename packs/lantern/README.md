@@ -1,6 +1,6 @@
 # lantern（夕暮れのランタン）
 
-party2reの標準パックの候補。名前とIDは仮で、公開するまで変えられる。画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
+画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
 
 ## 特徴
 
