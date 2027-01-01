@@ -31,3 +31,18 @@ Every design is original and resembles no existing game, film, brand or characte
 - bg_map0: an underground maze of squat stone walls and a few square passages across the rear, faint sunrise from ventilation shaft above Ground: smooth muted slate-grey flagstones.
 
 無人、前景の広さ・朝の光・場所の差を確認。
+
+- bg_map1: sealed underground catacombs, squat stone sarcophagi recessed in niches, a massive round sealed stone slab with abstract carvings, soft dusty dawn light from narrow shafts Ground: pale desaturated grey-brown stone.
+- bg_map2: interior of a vertical ruined tower, bridges and open square trap shafts visible safely behind the empty stage, tall window slits admitting dawn Ground: muted golden grey flat flagstones.
+- bg_map3: an enchanted dense sea of twisted trees, winding paths branching behind the stage, fern silhouettes, soft pale lavender and gold morning mist Ground: muted dim green forest earth.
+- bg_map4: a vast forbidding maze, tall rough stone labyrinth walls with multiple angled openings and worn stone pillars, soft dusty early light Ground: desaturated cool slate packed stone.
+- bg_map5: an ancient puzzle temple, stone panels with circular gear motifs, three enormous stone mechanisms recessed in walls, pale dawn light through roof cracks, no lettering Ground: muted buff stone tile.
+- bg_map6: a choice corridor with three distinct archways leading into different dim corridors, branching symmetrical architecture, pale shafts of dawn light Ground: soft light grey simple stone.
+- bg_map7: a natural volcanic cavern of jagged basalt rock formations flanking a distant stream of magma, no constructed archways, dawn pale light filtering through a narrow vent Ground: flat dull reddish basalt.
+- bg_map8: a vast deserted desert of wind-carved sandstone mesas and smoothly rolling dunes, sparse rocks far away, hazy gold sunrise, no buildings Ground: light muted sand.
+- bg_map9: a sealed natural stone cave, several massive irregular standing stones with abstract etched marks and one blocked rock passage, no writing, pale reflected dawn light Ground: smooth grey-green rock floor.
+- bg_map10: a tall sinister magic tower chamber with curved dark slate walls, brackets holding sealed blank sword-shaped recesses, pale sunrise from high slit openings, no active magic Ground: muted purple-grey stone.
+- bg_map11: lonely ancient trial corridor with side recesses and two distinct stone statues of abstract columns, narrow roof openings, no figures or characters, dawn shafts in dusty air Ground: warm grey flat stone.
+- bg_map12: a wide abyssal passage bordered by deep black chasms beyond the playable stage, giant rough stone arches disappearing into faint pale dawn mist, no invented scenery Ground: plain cool grey rock floor.
+
+全12枚、場所の形状と色、無人の舞台を確認。bg_map3の木立等は背景中の自然物として使用。
