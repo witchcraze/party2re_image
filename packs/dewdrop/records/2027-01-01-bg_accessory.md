@@ -64,4 +64,14 @@ Every design is original and resembles no existing game, film, brand or characte
 - `bg_helper`: a modest adventurer help-desk room, low wooden reception counter with a small brass service bell, plain shelf with closed boxes, morning light / 地面: muted warm grey planks
 - `bg_item`: a small general item shop with shelves of corked potions, folded cloth, jars and sacks, wooden counter at back, plain morning sunlit interior / 地面: warm muted oak floor
 - `bg_job_change`: a guild training chamber containing a weapon rack, practice dummy made of simple bound straw without a face, small robe stand and bare floor, morning light / 地面: muted beige-gray flagstones
+- `bg_join_guild`: a warm guild reception hall with a substantial empty counter, a noticeboard with blank papers, two plain unmarked banners and benches at the far edges, morning light / 地面: muted rosy-brown wood
+- `bg_library`: an ancient library interior with tall dark wooden shelves, a reading desk and a large round window, shafts of low dawn light / 地面: warm muted brown planks
+- `bg_lot`: a cheerful lottery stand interior, wooden hand-cranked spherical raffle drum with a small tray of colored balls on a counter, no lettering or numbers / 地面: warm muted light wood floor
+- `bg_medal`: a small royal chamber with a compact empty throne, a display cabinet of metal medallions and a blue velvet curtain, no markings or numbers / 地面: mid-tone lilac-gray marble
+- `bg_name_change`: a mystical fortune teller's room, round table with a clear crystal ball and two closed scrolls, mauve drapes, gentle morning sun through a side aperture / 地面: muted rose-brown wood
+- `bg_none`: a completely empty neutral simple room with a plain cream-lilac plaster wall, a low indistinct light from an off-screen window, no props, no decoration / 地面: muted warm grey wood
+- `bg_phantom`: a mysterious spectral dance hall, translucent pale-lilac hanging veils and ghostly reflections on a quiet floor, faint gold dawn light from high unseen openings, no apparitions or people / 地面: muted lavender-grey polished stone
+- `bg_photo`: an empty old-fashioned fantasy portrait studio, a plain soft blue cloth backdrop, a tripod camera with bellows, simple wooden stool pushed beside it and a window diffuser / 地面: warm muted brown wood
+- `bg_plantation`: a calm cultivated farm field and glass greenhouse behind rows of leafy crops, open sunrise through soft morning mist, no characters / 地面: muted brown packed soil
+- `bg_quest`: an adventurer quest reception room, one service desk with a large noticeboard of blank parchment panels and a rolled map, quiet wooden interior, dawn window / 地面: muted warm brown wood
 
