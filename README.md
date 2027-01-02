@@ -11,7 +11,7 @@
 | Nano Banana（Antigravity、Gemini API） | gpt-image（ChatGPTのdot、Codex） |
 | [量産の手順 #7](https://github.com/witchcraze/party2re_image/issues/7) | [量産の手順 #12](https://github.com/witchcraze/party2re_image/issues/12) |
 
-次の2つは、作り始めたところ。
+次の2つは、現代の高精細ドット絵。`dewdrop` は全画像を公開していて、`moonflower` は作り始めたところ。
 
 | [dewdrop（朝のしずく）](packs/dewdrop/README.md) | [moonflower（月夜のよるがお）](packs/moonflower/README.md) |
 | --- | --- |
@@ -28,7 +28,7 @@
 | ギルドのマーク、部屋の状態、勲章 |
 | SVG（Claude） |
 
-画像はまだ足している途中。公開したパックの名前とIDは変えない。party2reの管理者が、使うパックと優先順を選べる。
+公開したパックの名前とIDは変えない。party2reの管理者が、使うパックと優先順を選べる。
 
 ## 構成
 
