@@ -1,6 +1,6 @@
 # dewdrop（朝のしずく）
 
-夜明けの光の中の、みずみずしいパック。現代の高精細ドット絵で、表情とポーズが明るい。名前とIDは仮で、公開するまで変えられる。画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
+夜明けの光の中の、みずみずしいパック。現代の高精細ドット絵で、表情とポーズが明るい。画風の基準は [concept.jpg](concept.jpg)、作った過程は [records/](records/) にある。
 
 ![コンセプトイメージ](concept.jpg)
 
